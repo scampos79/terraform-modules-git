@@ -3,6 +3,7 @@ resource "local_file" "resumen" {
 
   content = <<-EOT
     Inventario generado desde un modulo Terraform
+    Version del modulo: 1.1.0
     Cantidad de servidores: ${length(var.servidores)}
     Servidores: ${join(", ", keys(var.servidores))}
   EOT
